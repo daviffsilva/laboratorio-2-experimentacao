@@ -1,0 +1,4 @@
+.venv/
+ck_results/
+java_repos_top1000.json
+java_repos_top1000.csv
