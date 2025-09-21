@@ -233,7 +233,7 @@ def main():
         
         # Exibe os primeiros 10 repositórios
         print(f"\n[+] Primeiros 10 repositórios Java encontrados:")
-        for i, repo in enumerate(java_repos[:10], 1):
+        for i, repo in enumerate(java_repos, 1):
             print(f"  {i:2d}. {repo['full_name']} ({repo['stars']} stars)")
         
         success_count = 0
